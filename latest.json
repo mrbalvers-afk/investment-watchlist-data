@@ -4,7 +4,7 @@
   "stale": false,
   "architecture": "Yahoo Finance primary + EODHD fallback only",
   "methodology": "Price return using Yahoo Close; invalid/zero closes excluded; EODHD used only when Yahoo fails",
-  "generated_at_utc": "2026-12-19T01:17:32.886Z",
+  "generated_at_utc": "2026-12-26T02:20:11.327Z",
   "instruments_requested": 37,
   "instruments_successful": 37,
   "instruments_failed": 0,
@@ -26,45 +26,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 1299
+        "date": "2026-12-24",
+        "close": 1271.800048828125
       },
       "returns": {
         "wtd": {
-          "percent": 6.93,
+          "percent": -3.84,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 1214.800048828125
+          "comparison_date": "2026-12-18",
+          "comparison_close": 1322.5999755859375
         },
         "ytd": {
-          "percent": 40.98,
+          "percent": 38.03,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 921.4000244140625
         },
         "y1": {
-          "percent": 48.63,
+          "percent": 41.47,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 874
+          "comparison_date": "2025-12-24",
+          "comparison_close": 899
         },
         "y2": {
-          "percent": 84.67,
+          "percent": 84.72,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 703.4000244140625
+          "comparison_date": "2024-12-24",
+          "comparison_close": 688.5
         },
         "y3": {
-          "percent": 91.99,
+          "percent": 86.04,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 676.5999755859375
+          "comparison_date": "2023-12-22",
+          "comparison_close": 683.5999755859375
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1280
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1281
       },
       "yahoo_symbol": "ASML.AS",
       "eodhd_symbol": "ASML.AS"
@@ -76,44 +76,44 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 353.5799865722656
+        "date": "2026-12-24",
+        "close": 349.94000244140625
       },
       "returns": {
         "wtd": {
-          "percent": -0.92,
+          "percent": -1.03,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 356.8699951171875
+          "comparison_date": "2026-12-17",
+          "comparison_close": 353.5799865722656
         },
         "ytd": {
-          "percent": -14.76,
+          "percent": -15.64,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 414.82000732421875
         },
         "y1": {
-          "percent": -15.09,
+          "percent": -19.1,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 416.4200134277344
+          "comparison_date": "2025-12-24",
+          "comparison_close": 432.5450134277344
         },
         "y2": {
-          "percent": 39.04,
+          "percent": 39.03,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 254.3000030517578
+          "comparison_date": "2024-12-24",
+          "comparison_close": 251.7100067138672
         },
         "y3": {
-          "percent": 81.05,
+          "percent": 75.7,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 195.2899932861328
+          "comparison_date": "2023-12-22",
+          "comparison_close": 199.1699981689453
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
+        "start": "2021-12-24",
+        "end": "2026-12-24",
         "observations": 1261
       },
       "yahoo_symbol": "SGLD.L",
@@ -126,33 +126,33 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-18",
-        "close": 53.97999954223633
+        "date": "2026-12-24",
+        "close": 54.099998474121094
       },
       "returns": {
         "wtd": {
-          "percent": -0.48,
+          "percent": 0.22,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 54.2400016784668
+          "comparison_date": "2026-12-18",
+          "comparison_close": 53.97999954223633
         },
         "ytd": {
-          "percent": -3.43,
+          "percent": -3.22,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 55.900001525878906
         },
         "y1": {
-          "percent": -3.26,
+          "percent": -2.98,
           "status": "ok",
-          "comparison_date": "2025-12-18",
-          "comparison_close": 55.79999923706055
+          "comparison_date": "2025-12-24",
+          "comparison_close": 55.7599983215332
         },
         "y2": {
-          "percent": -0.99,
+          "percent": -0.37,
           "status": "ok",
-          "comparison_date": "2024-12-18",
-          "comparison_close": 54.52000045776367
+          "comparison_date": "2024-12-24",
+          "comparison_close": 54.29999923706055
         },
         "y3": {
           "percent": null,
@@ -162,8 +162,8 @@
       },
       "history": {
         "start": "2024-07-11",
-        "end": "2026-12-18",
-        "observations": 599
+        "end": "2026-12-24",
+        "observations": 603
       },
       "yahoo_symbol": "3450.HK",
       "eodhd_symbol": null
@@ -175,45 +175,45 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 3.553999900817871
+        "date": "2026-12-24",
+        "close": 3.619999885559082
       },
       "returns": {
         "wtd": {
-          "percent": -0.17,
+          "percent": 1.86,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 3.559999942779541
+          "comparison_date": "2026-12-17",
+          "comparison_close": 3.553999900817871
         },
         "ytd": {
-          "percent": -35.21,
+          "percent": -34,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 5.485000133514404
         },
         "y1": {
-          "percent": -34.61,
+          "percent": -33.82,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 5.434999942779541
+          "comparison_date": "2025-12-24",
+          "comparison_close": 5.46999979019165
         },
         "y2": {
-          "percent": -18.64,
+          "percent": -19.23,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 4.368000030517578
+          "comparison_date": "2024-12-24",
+          "comparison_close": 4.48199987411499
         },
         "y3": {
-          "percent": -3.89,
+          "percent": 2.9,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 3.697999954223633
+          "comparison_date": "2023-12-22",
+          "comparison_close": 3.5179998874664307
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1228
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1227
       },
       "yahoo_symbol": "3032.HK",
       "eodhd_symbol": "3032.HK"
@@ -225,45 +225,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 110.33999633789062
+        "date": "2026-12-24",
+        "close": 114
       },
       "returns": {
         "wtd": {
-          "percent": 0.02,
+          "percent": 3.32,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 110.31999969482422
+          "comparison_date": "2026-12-17",
+          "comparison_close": 110.33999633789062
         },
         "ytd": {
-          "percent": 16.11,
+          "percent": 19.96,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 95.02999877929688
         },
         "y1": {
-          "percent": 18.53,
+          "percent": 21.89,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 93.08999633789062
+          "comparison_date": "2025-12-24",
+          "comparison_close": 93.52999877929688
         },
         "y2": {
-          "percent": 23.91,
+          "percent": 29.86,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 89.05000305175781
+          "comparison_date": "2024-12-24",
+          "comparison_close": 87.79000091552734
         },
         "y3": {
-          "percent": 39.62,
+          "percent": 44.91,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 79.02999877929688
+          "comparison_date": "2023-12-22",
+          "comparison_close": 78.66999816894531
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1279
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1278
       },
       "yahoo_symbol": "TDT.AS",
       "eodhd_symbol": "TDT.AS"
@@ -275,45 +275,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 258.20001220703125
+        "date": "2026-12-24",
+        "close": 269
       },
       "returns": {
         "wtd": {
-          "percent": -1.26,
+          "percent": 4.18,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 261.5
+          "comparison_date": "2026-12-17",
+          "comparison_close": 258.20001220703125
         },
         "ytd": {
-          "percent": 18.44,
+          "percent": 23.39,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 218
         },
         "y1": {
-          "percent": 20.04,
+          "percent": 23.59,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 215.10000610351562
+          "comparison_date": "2025-12-24",
+          "comparison_close": 217.64999389648438
         },
         "y2": {
-          "percent": 40.39,
+          "percent": 47.53,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 183.9199981689453
+          "comparison_date": "2024-12-24",
+          "comparison_close": 182.33999633789062
         },
         "y3": {
-          "percent": 55.21,
+          "percent": 61.46,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 166.36000061035156
+          "comparison_date": "2023-12-22",
+          "comparison_close": 166.60000610351562
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1278
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1277
       },
       "yahoo_symbol": "CD9.PA",
       "eodhd_symbol": "CD9.PA"
@@ -325,45 +325,45 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 2640
+        "date": "2026-12-24",
+        "close": 2610
       },
       "returns": {
         "wtd": {
-          "percent": -0.68,
+          "percent": -1.14,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 2658
+          "comparison_date": "2026-12-17",
+          "comparison_close": 2640
         },
         "ytd": {
-          "percent": -15.14,
+          "percent": -16.1,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 3111
         },
         "y1": {
-          "percent": -14.56,
+          "percent": -18.77,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 3090
+          "comparison_date": "2025-12-24",
+          "comparison_close": 3213
         },
         "y2": {
-          "percent": 38.58,
+          "percent": 39.13,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 1905
+          "comparison_date": "2024-12-24",
+          "comparison_close": 1876
         },
         "y3": {
-          "percent": 80.51,
+          "percent": 75.82,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 1462.5
+          "comparison_date": "2023-12-22",
+          "comparison_close": 1484.5
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1226
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1225
       },
       "yahoo_symbol": "2840.HK",
       "eodhd_symbol": "2840.HK"
@@ -375,44 +375,44 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 22.040000915527344
+        "date": "2026-12-24",
+        "close": 22.860000610351562
       },
       "returns": {
         "wtd": {
-          "percent": -1.61,
+          "percent": 3.01,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 22.399999618530273
+          "comparison_date": "2026-12-18",
+          "comparison_close": 22.192399978637695
         },
         "ytd": {
-          "percent": -14.64,
+          "percent": -11.46,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 25.81999969482422
         },
         "y1": {
-          "percent": -14.11,
+          "percent": -12.08,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 25.65999984741211
+          "comparison_date": "2025-12-24",
+          "comparison_close": 26
         },
         "y2": {
-          "percent": 10.75,
+          "percent": 12.72,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 19.899999618530273
+          "comparison_date": "2024-12-24",
+          "comparison_close": 20.280000686645508
         },
         "y3": {
-          "percent": 31.5,
+          "percent": 38.8,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 16.760000228881836
+          "comparison_date": "2023-12-22",
+          "comparison_close": 16.469999313354492
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
+        "start": "2021-12-24",
+        "end": "2026-12-24",
         "observations": 1227
       },
       "yahoo_symbol": "2800.HK",
@@ -425,45 +425,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 39.70500183105469
+        "date": "2026-12-23",
+        "close": 40.529998779296875
       },
       "returns": {
         "wtd": {
-          "percent": 0.23,
+          "percent": 2.08,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 39.6150016784668
+          "comparison_date": "2026-12-17",
+          "comparison_close": 39.70500183105469
         },
         "ytd": {
-          "percent": 15.98,
+          "percent": 18.39,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 34.23500061035156
         },
         "y1": {
-          "percent": 18.28,
+          "percent": 19.03,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 33.56999969482422
+          "comparison_date": "2025-12-23",
+          "comparison_close": 34.04999923706055
         },
         "y2": {
-          "percent": 17.87,
+          "percent": 21.93,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 33.685001373291016
+          "comparison_date": "2024-12-23",
+          "comparison_close": 33.2400016784668
         },
         "y3": {
-          "percent": 36.73,
+          "percent": 39.06,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 29.040000915527344
+          "comparison_date": "2023-12-22",
+          "comparison_close": 29.145000457763672
         }
       },
       "history": {
         "start": "2023-09-13",
-        "end": "2026-12-17",
-        "observations": 829
+        "end": "2026-12-23",
+        "observations": 832
       },
       "yahoo_symbol": "XZDW.DE",
       "eodhd_symbol": "XZDW.XETRA"
@@ -475,45 +475,45 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 20.360000610351562
+        "date": "2026-12-24",
+        "close": 20.920000076293945
       },
       "returns": {
         "wtd": {
-          "percent": -0.78,
+          "percent": 2.75,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 20.520000457763672
+          "comparison_date": "2026-12-17",
+          "comparison_close": 20.360000610351562
         },
         "ytd": {
-          "percent": -23.23,
+          "percent": -21.12,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 26.520000457763672
         },
         "y1": {
-          "percent": -22.94,
+          "percent": -21.53,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 26.420000076293945
+          "comparison_date": "2025-12-24",
+          "comparison_close": 26.65999984741211
         },
         "y2": {
-          "percent": -0.2,
+          "percent": 0.67,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 20.399999618530273
+          "comparison_date": "2024-12-24",
+          "comparison_close": 20.780000686645508
         },
         "y3": {
-          "percent": 17.28,
+          "percent": 24.52,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 17.360000610351562
+          "comparison_date": "2023-12-22",
+          "comparison_close": 16.799999237060547
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1227
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1226
       },
       "yahoo_symbol": "2801.HK",
       "eodhd_symbol": "2801.HK"
@@ -525,45 +525,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 490.2300109863281
+        "date": "2026-12-24",
+        "close": 504.5299987792969
       },
       "returns": {
         "wtd": {
-          "percent": 0,
+          "percent": 1.86,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 490.2099914550781
+          "comparison_date": "2026-12-18",
+          "comparison_close": 495.3399963378906
         },
         "ytd": {
-          "percent": 2.01,
+          "percent": 4.99,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 480.57000732421875
         },
         "y1": {
-          "percent": 2.17,
+          "percent": 3.6,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 479.79998779296875
+          "comparison_date": "2025-12-24",
+          "comparison_close": 487.010009765625
         },
         "y2": {
-          "percent": 12.55,
+          "percent": 16.65,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 435.57000732421875
+          "comparison_date": "2024-12-24",
+          "comparison_close": 432.5
         },
         "y3": {
-          "percent": 31.44,
+          "percent": 34.97,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 372.9800109863281
+          "comparison_date": "2023-12-22",
+          "comparison_close": 373.79998779296875
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "DIA",
       "eodhd_symbol": "DIA.US"
@@ -575,45 +575,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 44.720001220703125
+        "date": "2026-12-24",
+        "close": 45.959999084472656
       },
       "returns": {
         "wtd": {
-          "percent": 3.54,
+          "percent": 2.77,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 43.189998626708984
+          "comparison_date": "2026-12-17",
+          "comparison_close": 44.720001220703125
         },
         "ytd": {
-          "percent": 6.12,
+          "percent": 9.07,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 42.13999938964844
         },
         "y1": {
-          "percent": 10.64,
+          "percent": 8.83,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 40.41999816894531
+          "comparison_date": "2025-12-24",
+          "comparison_close": 42.22999954223633
         },
         "y2": {
-          "percent": 28.84,
+          "percent": 32.49,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 34.709999084472656
+          "comparison_date": "2024-12-24",
+          "comparison_close": 34.689998626708984
         },
         "y3": {
-          "percent": 82.27,
+          "percent": 87.1,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 24.53499984741211
+          "comparison_date": "2023-12-22",
+          "comparison_close": 24.565000534057617
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1261
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1260
       },
       "yahoo_symbol": "IUIT.L",
       "eodhd_symbol": "IUIT.LSE"
@@ -625,45 +625,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 4.90749979019165
+        "date": "2026-12-24",
+        "close": 4.89300012588501
       },
       "returns": {
         "wtd": {
-          "percent": -0.25,
+          "percent": -0.3,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 4.920000076293945
+          "comparison_date": "2026-12-17",
+          "comparison_close": 4.90749979019165
         },
         "ytd": {
-          "percent": -0.6,
+          "percent": -0.89,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 4.936999797821045
         },
         "y1": {
-          "percent": -0.3,
+          "percent": -0.69,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 4.922500133514404
+          "comparison_date": "2025-12-24",
+          "comparison_close": 4.927199840545654
         },
         "y2": {
-          "percent": 1.52,
+          "percent": 1.78,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 4.834099769592285
+          "comparison_date": "2024-12-24",
+          "comparison_close": 4.807600021362305
         },
         "y3": {
-          "percent": 4.27,
+          "percent": 3.29,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 4.706699848175049
+          "comparison_date": "2023-12-22",
+          "comparison_close": 4.737199783325195
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1278
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1277
       },
       "yahoo_symbol": "AGGH.AS",
       "eodhd_symbol": "AGGH.AS"
@@ -675,45 +675,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 54.36000061035156
+        "date": "2026-12-24",
+        "close": 56.650001525878906
       },
       "returns": {
         "wtd": {
-          "percent": -2.12,
+          "percent": 4.21,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 55.540000915527344
+          "comparison_date": "2026-12-17",
+          "comparison_close": 54.36000061035156
         },
         "ytd": {
-          "percent": 13.23,
+          "percent": 18,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 48.0099983215332
         },
         "y1": {
-          "percent": 15.21,
+          "percent": 18.71,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 47.185001373291016
+          "comparison_date": "2025-12-24",
+          "comparison_close": 47.720001220703125
         },
         "y2": {
-          "percent": 35.98,
+          "percent": 42.14,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 39.974998474121094
+          "comparison_date": "2024-12-24",
+          "comparison_close": 39.85499954223633
         },
         "y3": {
-          "percent": 51.93,
+          "percent": 56.58,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 35.779998779296875
+          "comparison_date": "2023-12-22",
+          "comparison_close": 36.18000030517578
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1279
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1278
       },
       "yahoo_symbol": "TDIV.AS",
       "eodhd_symbol": "TDIV.AS"
@@ -725,33 +725,33 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 31.1200008392334
+        "date": "2026-12-24",
+        "close": 30.799999237060547
       },
       "returns": {
         "wtd": {
-          "percent": -0.64,
+          "percent": -1.03,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 31.31999969482422
+          "comparison_date": "2026-12-17",
+          "comparison_close": 31.1200008392334
         },
         "ytd": {
-          "percent": -9.85,
+          "percent": -10.78,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 34.52000045776367
         },
         "y1": {
-          "percent": -8.2,
+          "percent": -10.26,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 33.900001525878906
+          "comparison_date": "2025-12-24",
+          "comparison_close": 34.31999969482422
         },
         "y2": {
-          "percent": 11.7,
+          "percent": 9.84,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 27.860000610351562
+          "comparison_date": "2024-12-24",
+          "comparison_close": 28.040000915527344
         },
         "y3": {
           "percent": null,
@@ -760,8 +760,8 @@
       },
       "history": {
         "start": "2024-04-24",
-        "end": "2026-12-17",
-        "observations": 652
+        "end": "2026-12-24",
+        "observations": 655
       },
       "yahoo_symbol": "2846.HK",
       "eodhd_symbol": "2846.HK"
@@ -773,27 +773,27 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 68.31999969482422
+        "date": "2026-12-24",
+        "close": 69.86000061035156
       },
       "returns": {
         "wtd": {
-          "percent": 0.21,
+          "percent": 2.25,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 68.18000030517578
+          "comparison_date": "2026-12-17",
+          "comparison_close": 68.31999969482422
         },
         "ytd": {
-          "percent": 6.32,
+          "percent": 8.71,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 64.26000213623047
         },
         "y1": {
-          "percent": 9.84,
+          "percent": 9.16,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 62.20000076293945
+          "comparison_date": "2025-12-24",
+          "comparison_close": 64
         },
         "y2": {
           "percent": null,
@@ -808,8 +808,8 @@
       },
       "history": {
         "start": "2025-07-24",
-        "end": "2026-12-17",
-        "observations": 346
+        "end": "2026-12-24",
+        "observations": 349
       },
       "yahoo_symbol": "3064.HK",
       "eodhd_symbol": "3064.HK"
@@ -821,45 +821,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 67.91000366210938
+        "date": "2026-12-23",
+        "close": 69.33999633789062
       },
       "returns": {
         "wtd": {
-          "percent": -0.45,
+          "percent": 2.11,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 68.22000122070312
+          "comparison_date": "2026-12-17",
+          "comparison_close": 67.91000366210938
         },
         "ytd": {
-          "percent": 21.46,
+          "percent": 24.02,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 55.90999984741211
         },
         "y1": {
-          "percent": 22.8,
+          "percent": 24.73,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 55.29999923706055
+          "comparison_date": "2025-12-23",
+          "comparison_close": 55.59000015258789
         },
         "y2": {
-          "percent": 18.48,
+          "percent": 22.68,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 57.31999969482422
+          "comparison_date": "2024-12-23",
+          "comparison_close": 56.52000045776367
         },
         "y3": {
-          "percent": 44.03,
+          "percent": 47,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 47.150001525878906
+          "comparison_date": "2023-12-22",
+          "comparison_close": 47.16999816894531
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1272
+        "start": "2021-12-23",
+        "end": "2026-12-23",
+        "observations": 1271
       },
       "yahoo_symbol": "SP2Q.DE",
       "eodhd_symbol": "SP2Q.XETRA"
@@ -871,45 +871,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 29.200000762939453
+        "date": "2026-12-24",
+        "close": 30.3799991607666
       },
       "returns": {
         "wtd": {
-          "percent": -1.22,
+          "percent": 2.64,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 29.559999465942383
+          "comparison_date": "2026-12-18",
+          "comparison_close": 29.600000381469727
         },
         "ytd": {
-          "percent": 20.06,
+          "percent": 24.91,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 24.32200050354004
         },
         "y1": {
-          "percent": 19.96,
+          "percent": 24.49,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 24.341999053955078
+          "comparison_date": "2025-12-24",
+          "comparison_close": 24.40399932861328
         },
         "y2": {
-          "percent": 28.63,
+          "percent": 34.79,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 22.700000762939453
+          "comparison_date": "2024-12-24",
+          "comparison_close": 22.538000106811523
         },
         "y3": {
-          "percent": 42.12,
+          "percent": 49.21,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 20.54599952697754
+          "comparison_date": "2023-12-22",
+          "comparison_close": 20.360000610351562
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "HDV",
       "eodhd_symbol": "HDV.US"
@@ -921,45 +921,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 76.95999908447266
+        "date": "2026-12-24",
+        "close": 79.43000030517578
       },
       "returns": {
         "wtd": {
-          "percent": -1.05,
+          "percent": 1.98,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 77.77999877929688
+          "comparison_date": "2026-12-18",
+          "comparison_close": 77.88999938964844
         },
         "ytd": {
-          "percent": 10.86,
+          "percent": 14.42,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 69.41999816894531
         },
         "y1": {
-          "percent": 11.18,
+          "percent": 13.18,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 69.22000122070312
+          "comparison_date": "2025-12-24",
+          "comparison_close": 70.18000030517578
         },
         "y2": {
-          "percent": 23.06,
+          "percent": 27.8,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 62.540000915527344
+          "comparison_date": "2024-12-24",
+          "comparison_close": 62.150001525878906
         },
         "y3": {
-          "percent": 43.1,
+          "percent": 48.38,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 53.779998779296875
+          "comparison_date": "2023-12-22",
+          "comparison_close": 53.529998779296875
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "DGRO",
       "eodhd_symbol": "DGRO.US"
@@ -971,45 +971,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 74.44000244140625
+        "date": "2026-12-24",
+        "close": 75.48999786376953
       },
       "returns": {
         "wtd": {
-          "percent": 0.32,
+          "percent": 1.41,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 74.19999694824219
+          "comparison_date": "2026-12-17",
+          "comparison_close": 74.44000244140625
         },
         "ytd": {
-          "percent": 23.73,
+          "percent": 25.47,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 60.165000915527344
         },
         "y1": {
-          "percent": 26.47,
+          "percent": 25.96,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 58.86000061035156
+          "comparison_date": "2025-12-24",
+          "comparison_close": 59.93000030517578
         },
         "y2": {
-          "percent": 72.27,
+          "percent": 77.16,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 43.209999084472656
+          "comparison_date": "2024-12-24",
+          "comparison_close": 42.61000061035156
         },
         "y3": {
-          "percent": 86.94,
+          "percent": 87.37,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 39.81999969482422
+          "comparison_date": "2023-12-22",
+          "comparison_close": 40.290000915527344
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1261
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1260
       },
       "yahoo_symbol": "IWVL.L",
       "eodhd_symbol": "IWVL.LSE"
@@ -1021,45 +1021,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 86.80999755859375
+        "date": "2026-12-24",
+        "close": 89.3550033569336
       },
       "returns": {
         "wtd": {
-          "percent": -2.22,
+          "percent": 2.93,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 88.77749633789062
+          "comparison_date": "2026-12-17",
+          "comparison_close": 86.80999755859375
         },
         "ytd": {
-          "percent": 5.89,
+          "percent": 9,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 81.9800033569336
         },
         "y1": {
-          "percent": 7.1,
+          "percent": 9.23,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 81.05500030517578
+          "comparison_date": "2025-12-24",
+          "comparison_close": 81.80500030517578
         },
         "y2": {
-          "percent": 28.8,
+          "percent": 34.58,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 67.4000015258789
+          "comparison_date": "2024-12-24",
+          "comparison_close": 66.3949966430664
         },
         "y3": {
-          "percent": 40.79,
+          "percent": 44.08,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 61.65999984741211
+          "comparison_date": "2023-12-22",
+          "comparison_close": 62.01750183105469
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1260
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1259
       },
       "yahoo_symbol": "VHYD.L",
       "eodhd_symbol": "VHYD.LSE"
@@ -1071,45 +1071,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 274.8399963378906
+        "date": "2026-12-24",
+        "close": 280.3800048828125
       },
       "returns": {
         "wtd": {
-          "percent": 4.22,
+          "percent": 0.48,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 263.7200012207031
+          "comparison_date": "2026-12-18",
+          "comparison_close": 279.04998779296875
         },
         "ytd": {
-          "percent": 8.67,
+          "percent": 10.86,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 252.9199981689453
         },
         "y1": {
-          "percent": 11.19,
+          "percent": 9.15,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 247.19000244140625
+          "comparison_date": "2025-12-24",
+          "comparison_close": 256.8699951171875
         },
         "y2": {
-          "percent": 24.6,
+          "percent": 28.49,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 220.5800018310547
+          "comparison_date": "2024-12-24",
+          "comparison_close": 218.2100067138672
         },
         "y3": {
-          "percent": 64.1,
+          "percent": 66.87,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 167.47999572753906
+          "comparison_date": "2023-12-22",
+          "comparison_close": 168.02000427246094
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "QQQM",
       "eodhd_symbol": "QQQM.US"
@@ -1121,45 +1121,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 9.789999961853027
+        "date": "2026-12-24",
+        "close": 9.979999542236328
       },
       "returns": {
         "wtd": {
-          "percent": -0.7,
+          "percent": 1.94,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 9.859000205993652
+          "comparison_date": "2026-12-17",
+          "comparison_close": 9.789999961853027
         },
         "ytd": {
-          "percent": 7.84,
+          "percent": 9.94,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 9.07800006866455
         },
         "y1": {
-          "percent": 8.91,
+          "percent": 8.94,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 8.98900032043457
+          "comparison_date": "2025-12-24",
+          "comparison_close": 9.16100025177002
         },
         "y2": {
-          "percent": 25.63,
+          "percent": 32.05,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 7.793000221252441
+          "comparison_date": "2024-12-24",
+          "comparison_close": 7.557499885559082
         },
         "y3": {
-          "percent": 43.86,
+          "percent": 43.76,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 6.804999828338623
+          "comparison_date": "2023-12-22",
+          "comparison_close": 6.941999912261963
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1261
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1260
       },
       "yahoo_symbol": "WSML.L",
       "eodhd_symbol": "WSML.LSE"
@@ -1171,45 +1171,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 33.689998626708984
+        "date": "2026-12-24",
+        "close": 34.81999969482422
       },
       "returns": {
         "wtd": {
-          "percent": -0.97,
+          "percent": 1.84,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 34.02000045776367
+          "comparison_date": "2026-12-18",
+          "comparison_close": 34.189998626708984
         },
         "ytd": {
-          "percent": 22.82,
+          "percent": 26.94,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 27.43000030517578
         },
         "y1": {
-          "percent": 22.07,
+          "percent": 25.89,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 27.600000381469727
+          "comparison_date": "2025-12-24",
+          "comparison_close": 27.65999984741211
         },
         "y2": {
-          "percent": 21.14,
+          "percent": 26.25,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 27.809999465942383
+          "comparison_date": "2024-12-24",
+          "comparison_close": 27.579999923706055
         },
         "y3": {
-          "percent": 33.78,
+          "percent": 37.72,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 25.183332443237305
+          "comparison_date": "2023-12-22",
+          "comparison_close": 25.28333282470703
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "SCHD",
       "eodhd_symbol": "SCHD.US"
@@ -1221,45 +1221,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 126.66699981689453
+        "date": "2026-12-24",
+        "close": 130.98300170898438
       },
       "returns": {
         "wtd": {
-          "percent": 1.1,
+          "percent": 3.41,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 125.29299926757812
+          "comparison_date": "2026-12-17",
+          "comparison_close": 126.66699981689453
         },
         "ytd": {
-          "percent": 14.05,
+          "percent": 17.94,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 111.06300354003906
         },
         "y1": {
-          "percent": 16.21,
+          "percent": 17.93,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 109.0009994506836
+          "comparison_date": "2025-12-24",
+          "comparison_close": 111.06700134277344
         },
         "y2": {
-          "percent": 15.89,
+          "percent": 20.12,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 109.30000305175781
+          "comparison_date": "2024-12-24",
+          "comparison_close": 109.04000091552734
         },
         "y3": {
-          "percent": 54.03,
+          "percent": 59.84,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 82.23300170898438
+          "comparison_date": "2023-12-22",
+          "comparison_close": 81.94499969482422
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1277
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1276
       },
       "yahoo_symbol": "VUSA.AS",
       "eodhd_symbol": "VUSA.AS"
@@ -1271,45 +1271,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 238.9199981689453
+        "date": "2026-12-24",
+        "close": 245.14999389648438
       },
       "returns": {
         "wtd": {
-          "percent": 0.02,
+          "percent": 1.34,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 238.8800048828125
+          "comparison_date": "2026-12-18",
+          "comparison_close": 241.89999389648438
         },
         "ytd": {
-          "percent": 8.71,
+          "percent": 11.54,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 219.77999877929688
         },
         "y1": {
-          "percent": 9.1,
+          "percent": 10.23,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 218.99000549316406
+          "comparison_date": "2025-12-24",
+          "comparison_close": 222.38999938964844
         },
         "y2": {
-          "percent": 18.74,
+          "percent": 23.1,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 201.22000122070312
+          "comparison_date": "2024-12-24",
+          "comparison_close": 199.13999938964844
         },
         "y3": {
-          "percent": 40.22,
+          "percent": 44.61,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 170.38999938964844
+          "comparison_date": "2023-12-22",
+          "comparison_close": 169.52000427246094
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "VIG",
       "eodhd_symbol": "VIG.US"
@@ -1321,45 +1321,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 95.23999786376953
+        "date": "2026-12-24",
+        "close": 97.54000091552734
       },
       "returns": {
         "wtd": {
-          "percent": -1,
+          "percent": 3.14,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 96.19999694824219
+          "comparison_date": "2026-12-18",
+          "comparison_close": 94.56999969482422
         },
         "ytd": {
-          "percent": 5.82,
+          "percent": 8.38,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 90
         },
         "y1": {
-          "percent": 6.87,
+          "percent": 8.11,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 89.12000274658203
+          "comparison_date": "2025-12-24",
+          "comparison_close": 90.22000122070312
         },
         "y2": {
-          "percent": 36.9,
+          "percent": 43.55,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 69.56999969482422
+          "comparison_date": "2024-12-24",
+          "comparison_close": 67.94999694824219
         },
         "y3": {
-          "percent": 47.13,
+          "percent": 48.17,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 64.7300033569336
+          "comparison_date": "2023-12-22",
+          "comparison_close": 65.83000183105469
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "VYMI",
       "eodhd_symbol": "VYMI.US"
@@ -1371,45 +1371,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 719.1400146484375
+        "date": "2026-12-24",
+        "close": 740.22998046875
       },
       "returns": {
         "wtd": {
-          "percent": 1.96,
+          "percent": 1.77,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 705.2899780273438
+          "comparison_date": "2026-12-18",
+          "comparison_close": 727.3900146484375
         },
         "ytd": {
-          "percent": 5.46,
+          "percent": 8.55,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 681.9199829101562
         },
         "y1": {
-          "percent": 7.11,
+          "percent": 7.22,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 671.4000244140625
+          "comparison_date": "2025-12-24",
+          "comparison_close": 690.3800048828125
         },
         "y2": {
-          "percent": 19.01,
+          "percent": 23.1,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 604.2899780273438
+          "comparison_date": "2024-12-24",
+          "comparison_close": 601.2999877929688
         },
         "y3": {
-          "percent": 52.37,
+          "percent": 56.28,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 471.9700012207031
+          "comparison_date": "2023-12-22",
+          "comparison_close": 473.6499938964844
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "SPY",
       "eodhd_symbol": "SPY.US"
@@ -1421,45 +1421,45 @@
       "currency": "HKD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 74.41999816894531
+        "date": "2026-12-24",
+        "close": 75.13999938964844
       },
       "returns": {
         "wtd": {
-          "percent": 1.39,
+          "percent": 0.97,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 73.4000015258789
+          "comparison_date": "2026-12-17",
+          "comparison_close": 74.41999816894531
         },
         "ytd": {
-          "percent": 4.82,
+          "percent": 5.83,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 71
         },
         "y1": {
-          "percent": 8.2,
+          "percent": 6.85,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 68.77999877929688
+          "comparison_date": "2025-12-24",
+          "comparison_close": 70.31999969482422
         },
         "y2": {
-          "percent": 35.56,
+          "percent": 36.77,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 54.900001525878906
+          "comparison_date": "2024-12-24",
+          "comparison_close": 54.939998626708984
         },
         "y3": {
-          "percent": 52.44,
+          "percent": 55.18,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 48.81999969482422
+          "comparison_date": "2023-12-22",
+          "comparison_close": 48.41999816894531
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1227
+        "start": "2021-12-24",
+        "end": "2026-12-24",
+        "observations": 1226
       },
       "yahoo_symbol": "3010.HK",
       "eodhd_symbol": "3010.HK"
@@ -1471,45 +1471,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 660.9500122070312
+        "date": "2026-12-24",
+        "close": 680.6799926757812
       },
       "returns": {
         "wtd": {
-          "percent": 1.93,
+          "percent": 1.49,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 648.4299926757812
+          "comparison_date": "2026-12-18",
+          "comparison_close": 670.7000122070312
         },
         "ytd": {
-          "percent": 5.39,
+          "percent": 8.54,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 627.1300048828125
         },
         "y1": {
-          "percent": 7.06,
+          "percent": 7.23,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 617.3499755859375
+          "comparison_date": "2025-12-24",
+          "comparison_close": 634.780029296875
         },
         "y2": {
-          "percent": 18.99,
+          "percent": 23.13,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 555.4500122070312
+          "comparison_date": "2024-12-24",
+          "comparison_close": 552.8200073242188
         },
         "y3": {
-          "percent": 51.75,
+          "percent": 56.37,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 435.5400085449219
+          "comparison_date": "2023-12-22",
+          "comparison_close": 435.2900085449219
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "VOO",
       "eodhd_symbol": "VOO.US"
@@ -1521,45 +1521,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 719.2899780273438
+        "date": "2026-12-24",
+        "close": 742.8800048828125
       },
       "returns": {
         "wtd": {
-          "percent": 1.52,
+          "percent": 1.78,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 708.489990234375
+          "comparison_date": "2026-12-18",
+          "comparison_close": 729.8599853515625
         },
         "ytd": {
-          "percent": 5.02,
+          "percent": 8.46,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 684.9400024414062
         },
         "y1": {
-          "percent": 6.97,
+          "percent": 7.14,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 672.4099731445312
+          "comparison_date": "2025-12-24",
+          "comparison_close": 693.3900146484375
         },
         "y2": {
-          "percent": 18.88,
+          "percent": 22.92,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 605.0499877929688
+          "comparison_date": "2024-12-24",
+          "comparison_close": 604.3599853515625
         },
         "y3": {
-          "percent": 51.06,
+          "percent": 56.13,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 476.1499938964844
+          "comparison_date": "2023-12-22",
+          "comparison_close": 475.82000732421875
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "IVV",
       "eodhd_symbol": "IVV.US"
@@ -1571,33 +1571,33 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 39.709999084472656
+        "date": "2026-12-23",
+        "close": 40.85499954223633
       },
       "returns": {
         "wtd": {
-          "percent": -0.68,
+          "percent": 2.88,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 39.97999954223633
+          "comparison_date": "2026-12-17",
+          "comparison_close": 39.709999084472656
         },
         "ytd": {
-          "percent": 12.78,
+          "percent": 16.03,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 35.209999084472656
         },
         "y1": {
-          "percent": 15.47,
+          "percent": 16.75,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 34.38999938964844
+          "comparison_date": "2025-12-23",
+          "comparison_close": 34.994998931884766
         },
         "y2": {
-          "percent": 30.95,
+          "percent": 37.35,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 30.325000762939453
+          "comparison_date": "2024-12-23",
+          "comparison_close": 29.7450008392334
         },
         "y3": {
           "percent": null,
@@ -1607,8 +1607,8 @@
       },
       "history": {
         "start": "2024-03-11",
-        "end": "2026-12-17",
-        "observations": 704
+        "end": "2026-12-23",
+        "observations": 707
       },
       "yahoo_symbol": "EXUS.DE",
       "eodhd_symbol": "EXUS.XETRA"
@@ -1620,45 +1620,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 44.67900085449219
+        "date": "2026-12-23",
+        "close": 44.17900085449219
       },
       "returns": {
         "wtd": {
-          "percent": 1.67,
+          "percent": -1.12,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 43.94300079345703
+          "comparison_date": "2026-12-17",
+          "comparison_close": 44.67900085449219
         },
         "ytd": {
-          "percent": 16.51,
+          "percent": 15.21,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 38.347999572753906
         },
         "y1": {
-          "percent": 21.03,
+          "percent": 16.79,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 36.91600036621094
+          "comparison_date": "2025-12-23",
+          "comparison_close": 37.82899856567383
         },
         "y2": {
-          "percent": 34.61,
+          "percent": 33.67,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 33.191001892089844
+          "comparison_date": "2024-12-23",
+          "comparison_close": 33.051998138427734
         },
         "y3": {
-          "percent": 57.89,
+          "percent": 56.28,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 28.29800033569336
+          "comparison_date": "2023-12-22",
+          "comparison_close": 28.270000457763672
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1272
+        "start": "2021-12-23",
+        "end": "2026-12-23",
+        "observations": 1271
       },
       "yahoo_symbol": "IS3N.DE",
       "eodhd_symbol": "IS3N.XETRA"
@@ -1670,45 +1670,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 11.447999954223633
+        "date": "2026-12-23",
+        "close": 11.718000411987305
       },
       "returns": {
         "wtd": {
-          "percent": 0.72,
+          "percent": 2.36,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 11.366000175476074
+          "comparison_date": "2026-12-17",
+          "comparison_close": 11.447999954223633
         },
         "ytd": {
-          "percent": 14.73,
+          "percent": 17.44,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 9.977999687194824
         },
         "y1": {
-          "percent": 17.63,
+          "percent": 18.05,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 9.732000350952148
+          "comparison_date": "2025-12-23",
+          "comparison_close": 9.925999641418457
         },
         "y2": {
-          "percent": 22.75,
+          "percent": 27.48,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 9.326000213623047
+          "comparison_date": "2024-12-23",
+          "comparison_close": 9.192000389099121
         },
         "y3": {
-          "percent": 54.8,
+          "percent": 58.16,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 7.395199775695801
+          "comparison_date": "2023-12-22",
+          "comparison_close": 7.40880012512207
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1274
+        "start": "2021-12-23",
+        "end": "2026-12-23",
+        "observations": 1273
       },
       "yahoo_symbol": "SPYI.DE",
       "eodhd_symbol": "SPYI.XETRA"
@@ -1720,45 +1720,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 156.91000366210938
+        "date": "2026-12-24",
+        "close": 161.22000122070312
       },
       "returns": {
         "wtd": {
-          "percent": 0.51,
+          "percent": 2.12,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 156.1199951171875
+          "comparison_date": "2026-12-18",
+          "comparison_close": 157.8800048828125
         },
         "ytd": {
-          "percent": 9.33,
+          "percent": 12.33,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 143.52000427246094
         },
         "y1": {
-          "percent": 8.92,
+          "percent": 11.14,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 144.05999755859375
+          "comparison_date": "2025-12-24",
+          "comparison_close": 145.05999755859375
         },
         "y2": {
-          "percent": 19.92,
+          "percent": 24.99,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 130.85000610351562
+          "comparison_date": "2024-12-24",
+          "comparison_close": 128.99000549316406
         },
         "y3": {
-          "percent": 42.08,
+          "percent": 45.31,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 110.44000244140625
+          "comparison_date": "2023-12-22",
+          "comparison_close": 110.94999694824219
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "VYM",
       "eodhd_symbol": "VYM.US"
@@ -1770,45 +1770,45 @@
       "currency": "EUR",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 16.596500396728516
+        "date": "2026-12-23",
+        "close": 17.052000045776367
       },
       "returns": {
         "wtd": {
-          "percent": 1.35,
+          "percent": 2.74,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 16.375999450683594
+          "comparison_date": "2026-12-17",
+          "comparison_close": 16.596500396728516
         },
         "ytd": {
-          "percent": 14.92,
+          "percent": 18.08,
           "status": "ok",
           "comparison_date": "2025-12-30",
           "comparison_close": 14.441499710083008
         },
         "y1": {
-          "percent": 17.62,
+          "percent": 18.41,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 14.11050033569336
+          "comparison_date": "2025-12-23",
+          "comparison_close": 14.401000022888184
         },
         "y2": {
-          "percent": 18.28,
+          "percent": 22.92,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 14.031499862670898
+          "comparison_date": "2024-12-23",
+          "comparison_close": 13.873000144958496
         },
         "y3": {
-          "percent": 58.99,
+          "percent": 63.93,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 10.43850040435791
+          "comparison_date": "2023-12-22",
+          "comparison_close": 10.402000427246094
         }
       },
       "history": {
         "start": "2023-11-02",
-        "end": "2026-12-17",
-        "observations": 748
+        "end": "2026-12-23",
+        "observations": 750
       },
       "yahoo_symbol": "SPYL.DE",
       "eodhd_symbol": "SPYL.XETRA"
@@ -1820,45 +1820,45 @@
       "currency": "USD",
       "source": "Yahoo Finance",
       "latest": {
-        "date": "2026-12-17",
-        "close": 18.420000076293945
+        "date": "2026-12-24",
+        "close": 19.020000457763672
       },
       "returns": {
         "wtd": {
-          "percent": 0.66,
+          "percent": 1.77,
           "status": "ok",
-          "comparison_date": "2026-12-11",
-          "comparison_close": 18.299999237060547
+          "comparison_date": "2026-12-18",
+          "comparison_close": 18.690000534057617
         },
         "ytd": {
-          "percent": 5.02,
+          "percent": 8.44,
           "status": "ok",
           "comparison_date": "2025-12-31",
           "comparison_close": 17.540000915527344
         },
         "y1": {
-          "percent": 7.03,
+          "percent": 7.15,
           "status": "ok",
-          "comparison_date": "2025-12-17",
-          "comparison_close": 17.209999084472656
+          "comparison_date": "2025-12-24",
+          "comparison_close": 17.75
         },
         "y2": {
-          "percent": 19.06,
+          "percent": 23.13,
           "status": "ok",
-          "comparison_date": "2024-12-17",
-          "comparison_close": 15.471699714660645
+          "comparison_date": "2024-12-24",
+          "comparison_close": 15.446700096130371
         },
         "y3": {
-          "percent": 52.19,
+          "percent": 56.65,
           "status": "ok",
-          "comparison_date": "2023-12-18",
-          "comparison_close": 12.103300094604492
+          "comparison_date": "2023-12-22",
+          "comparison_close": 12.14169979095459
         }
       },
       "history": {
-        "start": "2021-12-20",
-        "end": "2026-12-17",
-        "observations": 1254
+        "start": "2021-12-27",
+        "end": "2026-12-24",
+        "observations": 1255
       },
       "yahoo_symbol": "SWPPX",
       "eodhd_symbol": "SWPPX.US"
